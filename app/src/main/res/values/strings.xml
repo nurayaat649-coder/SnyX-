@@ -1,0 +1,35 @@
+<resources>
+    <string name="app_name">SnyX</string>
+    <string name="brand_name">SNYX</string>
+    <string name="brand_subtitle">SYSTEM CLEANER</string>
+    <string name="status_ready">READY</string>
+    <string name="status_scanning">SCANNING</string>
+    <string name="status_cleaning">PURGING</string>
+    <string name="status_cleaned">CLEANED</string>
+    <string name="tap_to_clean">CLEAN ALL</string>
+    <string name="scanning_now">SCANNING...</string>
+    <string name="purging_now">PURGING...</string>
+    <string name="system_optimal">OPTIMIZED</string>
+    <string name="clean_again">RESCAN</string>
+    <string name="ram_label">RAM</string>
+    <string name="storage_label">STORAGE</string>
+    <string name="freed_total_label">TOTAL FREED</string>
+    <string name="cleans_count_label">PURGES</string>
+    <string name="action_temp_cache">TEMP &amp; CACHE</string>
+    <string name="action_ram_boost">RAM BOOST</string>
+    <string name="action_system_cache">OS CACHE</string>
+    <string name="action_link_folder">ADD FOLDER</string>
+    <string name="action_deep_scan">DEEP SCAN</string>
+    <string name="action_history">HISTORY</string>
+    <string name="section_temp_targets">DETECTED TEMP ARTIFACTS</string>
+    <string name="empty_artifacts_title">SYSTEM TEMP CLEAR</string>
+    <string name="empty_artifacts_hint">No residual temp or cache files detected. Link a folder like Downloads to scan external temp files.</string>
+    <string name="linked_folders_title">LINKED FOLDERS</string>
+    <string name="history_sheet_title">PURGE TELEMETRY LOG</string>
+    <string name="cd_history_button">Open purge history</string>
+    <string name="cd_rescan_button">Rescan temporary files</string>
+    <string name="cd_clean_core_button">One-tap system cleanup</string>
+    <string name="cd_remove_folder">Remove linked folder</string>
+    <string name="cd_gaming_bg">SnyX dark violet gaming background</string>
+    <string name="cd_close_sheet">Close</string>
+</resources>

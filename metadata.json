@@ -1,0 +1,6 @@
+{
+  "name": "SnyX",
+  "description": "Gaming-styled Android system cleaner for purging temporary files, app caches, and reclaiming RAM in one tap.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
